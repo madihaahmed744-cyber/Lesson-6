@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>A Creepy Story</title>
+        <style>
+            body.dark {
+                color: white;
+                background:black;
+            }
+            button {
+              display: black;
+              margin: 5px;
+            }
+            .textEntry {
+                margin-top: 12px;
+                margin-bottom: 15px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>The Basement</h1>
+        <p id="story">I Wanted To Find My Friend, And He Was Hiding In The Basement.</p>
+        <button oneclick="goDark()">Get In The Mood</button>
+        <div class="textEntry">Type Your Name Here, If You Dare: <input type="text" Id="name"></div>
+        <button onclick="typeAndScream()">Please Don't Click Me</button>
+        <button oneclick="finishTheStory()">Tell Me What Happened</button>
+        
+    </body>
+</html>
